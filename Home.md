@@ -1,3 +1,3 @@
 Welcome to the hausarbeit wiki!
 
-First PAge for our Homework
+First Page for our Homework
